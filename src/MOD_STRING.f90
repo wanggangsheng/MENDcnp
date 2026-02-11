@@ -1,4 +1,4 @@
-!     
+!      
 ! File:   String_Utility.F90
 ! Author: wg4
 !

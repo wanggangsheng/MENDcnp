@@ -29,14 +29,14 @@ nDay =  2192
  MODEL CALIBRATION VARIABLES & DATA-FILE (see MEND_namelist.nml):
 VARid     VAR       Units     Calibrate tstep     obs_file            obs_file_column     OBJ       Weight    Tolerance 
 ------------------------------------------------------------------------------------------------------------------------
-    4     MBC       mgC-cm3       1         4     MBC.obs                 2                MARE      6.00      0.20
-    6     SOC       mgC-cm3       1         2     SOC.obs                 2                MARE      8.00      0.20
-   14     NH4       mgN-cm3       1         4     NH4.obs                 2                MARE      8.00      0.20
-   15     NO3       mgN-cm3       1         4     NO3.obs                 2                MARE      8.00      0.20
-   23     Nmn_net   mgN-cm3-h     1         2     Nmn_net.obs             2                MARE      6.00      0.20
-   26     nitrif_netmgN-cm3-h     1         2     Nitrif_net.obs          2                MARE      6.00      0.20
-   27     N2O       mgN-cm3-h     1         2     N2O.obs                 2                NSEC     50.00      0.00
-   43     SP        mgP-cm3       1         4     SP.obs                  2                MARE      8.00      0.20
+    4     MBC       mgC-cm3       1         4     MBC.obs                 2                MARE     54.00      0.20
+    6     SOC       mgC-cm3       1         2     SOC.obs                 2                MARE     89.00      0.20
+   14     NH4       mgN-cm3       1         4     NH4.obs                 2                MARE     89.00      0.20
+   15     NO3       mgN-cm3       1         4     NO3.obs                 2                MARE     89.00      0.20
+   23     Nmn_net   mgN-cm3-h     1         2     Nmn_net.obs             2                MARE     54.00      0.20
+   26     nitrif_netmgN-cm3-h     1         2     Nitrif_net.obs          2                MARE     54.00      0.20
+   27     N2O       mgN-cm3-h     1         2     N2O.obs                 2                NSEC    500.00      0.00
+   43     SP        mgP-cm3       1         4     SP.obs                  2                MARE     71.00      0.20
    USER SPEC.       10000         0.01         10             0
 
 
@@ -109,31 +109,31 @@ VARid     VAR       Units     Calibrate tstep     obs_file            obs_file_c
   47      Kp2u             0       0.009999        0.000000        0.010000
   48      Ku2p             0       0.000401        0.000010        0.010000
   49     wPUI6             0       5.535942        1.000000        6.000000
-  50   fpENZP6             1       0.156531        0.010000        2.000000
+  50   fpENZP6             0       0.156531        0.010000        2.000000
   51      VdP1             0       0.004671        0.000000      100.000000
   52      VdP2             0       0.008584        0.000000      100.000000
   53      VdP3             0       0.004782        0.000000      100.000000
-  54      KsP1             1       0.003478        0.000000        0.010000
-  55      KsP2             1       0.008519        0.000000        0.010000
-  56      KsP3             1       0.008749        0.000000        0.010000
-  57  KsP_amb6             1       0.000379        0.000000        0.010000
-  58KsP_plant6             1       0.009585        0.000000        0.010000
-  59  KsP_lab6             1       0.001614        0.000000        0.010000
-  60micr_bio2e             1      99.823653        0.000000      100.000000
+  54      KsP1             0       0.003478        0.000000        0.010000
+  55      KsP2             0       0.008519        0.000000        0.010000
+  56      KsP3             0       0.008749        0.000000        0.010000
+  57  KsP_amb6             0       0.000379        0.000000        0.010000
+  58KsP_plant6             0       0.009585        0.000000        0.010000
+  59  KsP_lab6             0       0.001614        0.000000        0.010000
+  60micr_bio2e             0      99.823653        0.000000      100.000000
   61  VdP_amb6             0       0.005422        0.000000      100.000000
   62VdP_plant6             0       0.006317        0.000000      100.000000
   63 VdP_surf6             0       0.005028        0.000000      100.000000
-  64enz_plant_             1       0.808416        0.000010        1.000000
-  65weath_rate             1       0.090248        0.000000        0.100000
-  66occlu_rate             1       0.000000        0.000000        0.100000
-  67p_adsorp_r             1       0.019341        0.000000        0.100000
-  68p_desorp_r             1       0.000010        0.000000        0.100000
-  69   rPleach             1       0.022008        0.000010        1.000000
+  64enz_plant_             0       0.808416        0.000010        1.000000
+  65weath_rate             0       0.090248        0.000000        0.100000
+  66occlu_rate             0       0.000000        0.000000        0.100000
+  67p_adsorp_r             0       0.019341        0.000000        0.100000
+  68p_desorp_r             0       0.000010        0.000000        0.100000
+  69   rPleach             0       0.022008        0.000010        1.000000
   70 Vdenit(2)             0       0.117247        0.000010    10000.000000
   71 Vdenit(3)             0    1136.966808        0.000010    10000.000000
   72 Vdenit(4)             0    3044.060468        0.000010    10000.000000
   73KsDenit(2)             0       0.057841        0.000000        0.100000
   74KsDenit(4)             0       0.085119        0.000000        0.100000
   75      rN2O             0       0.023958        0.001000      100.000000
->>Elapsed Time =  0   Hours  1 Minutes 23 Seconds
->>MEND RUN COMPLETED at: 2025-10-31 13:55:53
+>>Elapsed Time =  0   Hours  1 Minutes 22 Seconds
+>>MEND RUN COMPLETED at: 2026- 2-10  0:34:35

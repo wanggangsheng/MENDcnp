@@ -1,4 +1,4 @@
-MODULE MOD_OPT_TYPE       
+MODULE MOD_OPT_TYPE        
     ! File:   STRUCT_OPT.F90
     ! Author: GANGSHENG WANG @ ORNL
     ! Updated: May 5, 2015

@@ -183,7 +183,7 @@
     Cali_obs_file(1:4)          = 'Rh.obs',             'Ra.obs',           'Rs.obs',          'MBC.obs'
     Cali_obs_file_column(1:4)   =  2,                   2,                  2,                  2
     Cali_OBJ(1:4)               = 'NSEC',               'NSEC',             'NSEC',             'MARE'
-    Cali_OBJ_Weight(1:4)        =  10,                   10,                  250,                 6
+    Cali_OBJ_Weight(1:4)        =  10,                   10,                  250,               54
     Cali_OBJ_Tolerance(1:4)     =  0,                   0,                  0,                  0.2
 
     Cali_varid(5:8)             =  5,                   6,                  7,                  8         
@@ -194,7 +194,7 @@
     Cali_obs_file(5:8)          = 'Rh.obs',            'SOC.obs',          'SO_ISO.obs',       'ENZC_LIG.obs'
     Cali_obs_file_column(5:8)   =  2,                   2,                  2,                  2
     Cali_OBJ(5:8)               = 'AVGr',               'MARE',             'MARE',            'CORR'
-    Cali_OBJ_Weight(5:8)        =  2,                   8,                   0,                  2
+    Cali_OBJ_Weight(5:8)        =  2,                   89,                   0,                  2
     Cali_OBJ_Tolerance(5:8)     =  1.0,                 0.2,               0,                  0
 
     Cali_varid(9:12)            =  9,                   10,                 11,                 12
@@ -216,7 +216,7 @@
     Cali_obs_file(13:16)        = 'SOM_CN.obs',         'NH4.obs',          'NO3.obs',          'NO3_NO2.obs'
     Cali_obs_file_column(13:16) =  2,                   2,                  2,                  2
     Cali_OBJ(13:16)             = 'MARE',               'MARE',             'MARE',             'MARE'
-    Cali_OBJ_Weight(13:16)      =  5,                    8,                 8,                 10
+    Cali_OBJ_Weight(13:16)      =  5,                   89,                 89,                 10
     Cali_OBJ_Tolerance(13:16)   =  0,                   0.2,                0.2,                0.2
   
     Cali_varid(17:20)           =  17,                  18,                 19,                 20
@@ -238,7 +238,7 @@
     Cali_obs_file(21:24)        = 'Nmine_Solid.obs',   'NFix.obs',          'Nmn_net.obs',     'Nim_plant.obs'
     Cali_obs_file_column(21:24) =  2,                   2,                  2,                  2
     Cali_OBJ(21:24)             = 'MARE',               'MARt',             'MARE',             'MARt'
-    Cali_OBJ_Weight(21:24)      =  10,                  5,                  6,                  2
+    Cali_OBJ_Weight(21:24)      =  10,                  5,                  54,                  2
     Cali_OBJ_Tolerance(21:24)   =  0,                   0.2,                0.2,                0.5
 
     Cali_varid(25:28)           =  25,                  26,                 27,                 28
@@ -249,7 +249,7 @@
     Cali_obs_file(25:28)        = 'Nitrif.obs',        'Nitrif_net.obs',    'N2O.obs',         'Denitrif1.obs'
     Cali_obs_file_column(25:28) =  2,                   2,                  2,                  2
     Cali_OBJ(25:28)             = 'MARt',               'MARE',             'NSEC',             'MARt'
-    Cali_OBJ_Weight(25:28)      =  100,                 6,                  50,                 120
+    Cali_OBJ_Weight(25:28)      =  100,                 54,                  500,                 120
     Cali_OBJ_Tolerance(25:28)   =  0.3,                 0.2,                 0,                 0.3
 
     Cali_varid(29:32)           =  29,                  30,                 31,                 32
@@ -293,7 +293,7 @@
     Cali_obs_file(41:44)        = 'CO2_ovflow_N.obs', 'MB_CN.obs',         'SP.obs',        'TP.obs'
     Cali_obs_file_column(41:44) =  2,                   2,                    2,                 2
     Cali_OBJ(41:44)             = 'MARE',               'MARE',              'MARE',             'MARE'
-    Cali_OBJ_Weight(41:44)      =  20,                   2,                   8,                 10
+    Cali_OBJ_Weight(41:44)      =  20,                   2,                   71,                 10
     Cali_OBJ_Tolerance(41:44)   =  0,                   0,                    0.2,                 0.2
 
 !!----------------------------------------------------------------------------------

@@ -2253,7 +2253,8 @@ END
 			sOUT % MNPOOL % NO3     = sOUT % MNPOOL % NO3 + sOUT%MNFLUX%Nitrif *(1-phi**15)*(1.d0 - phi*sPAR%rN2O) - sOUT%MNFLUX%Denit(1)     
             sOUT%MNFLUX%Nitrifnet  =  sOUT%MNFLUX%Nitrif * (1.d0 - phi*sPAR%rN2O ) - sOUT%MNFLUX%Denit(1)&
 			-sOUT%MNFLUX%Nitrif *(phi**15)*(1.d0 - phi*sPAR%rN2O)
-			sOUT%MNFLUX%DNRA = sOUT%MNFLUX%Denit(2)*(1.0d0 / ( 1.0d0 + exp( -(sINP%CN%DOM- 12.0d0))))
+			sOUT%MNFLUX%DNRA = & 
+			sOUT%MNFLUX%Denit(2)*(1.0d0 / ( 1.0d0 + exp( -((sINP % CPOOL % DOM/(sINP % NPOOL % DOM+sOUT % MNPOOL % NO3)-12.0d0)))))
             sOUT % MNPOOL % NO2     = sINP % MNPOOL % NO2 + sOUT%MNFLUX%Denit(1) - sOUT%MNFLUX%Denit(2)&
 			-sOUT%MNFLUX%Nitrif *(phi**15)*(1.d0 - phi*sPAR%rN2O)                          
 			sOUT % MNPOOL % NO      = sINP % MNPOOL % NO &
@@ -2299,7 +2300,8 @@ END
 			
             sOUT%CFLUX%MBA_to_ENZNm = frENZNm * rtp1     
 			sOUT%CFLUX%MBA_to_ENZNm(2)= sOUT%CFLUX%MBA_to_ENZNm(2)*(1-(1.0d0 / ( 1.0d0 + exp( -(sINP%CN%DOM- 12.0d0)))))
-			sOUT%CFLUX%MBA_to_ENZDNRA = sOUT%CFLUX%MBA_to_ENZNm(2)*(1.0d0 / ( 1.0d0 + exp( -(sINP%CN%DOM- 12.0d0))))
+			sOUT%CFLUX%MBA_to_ENZDNRA = sOUT%CFLUX%MBA_to_ENZNm(2)*&
+			(1.0d0 / ( 1.0d0 + exp( -((sINP % CPOOL % DOM/(sINP % NPOOL % DOM+sOUT % MNPOOL % NO3)- 12.0d0)))))
 			sOUT%CFLUX%MBA_to_ENZNm(4)= sOUT%CFLUX%MBA_to_ENZNm(4)*(1-phi**5)
 			sOUT%CFLUX%MBA_to_ENZANAMMOX =sOUT%CFLUX%MBA_to_ENZNm(4)*(phi**5)
 			
@@ -2307,7 +2309,8 @@ END
 
             sOUT%CFLUX%ENZNm_to_DOM = sPAR%rENZM * sINP%CPOOL%ENZNm          
 			sOUT%CFLUX%ENZNm_to_DOM(2)=sOUT%CFLUX%ENZNm_to_DOM(2)*(1-(1.0d0 / ( 1.0d0 + exp( -(sINP%CN%DOM- 12.0d0)))))
-			sOUT%CFLUX%ENZDNRA_to_DOM =sOUT%CFLUX%ENZNm_to_DOM(2)*(1.0d0 / ( 1.0d0 + exp( -(sINP%CN%DOM- 12.0d0))))
+			sOUT%CFLUX%ENZDNRA_to_DOM =sOUT%CFLUX%ENZNm_to_DOM(2)*&
+			(1.0d0 / ( 1.0d0 + exp( -((sINP % CPOOL % DOM/(sINP % NPOOL % DOM+sOUT % MNPOOL % NO3)- 12.0d0)))))
 			sOUT%CFLUX%ENZNm_to_DOM(4)=sOUT%CFLUX%ENZNm_to_DOM(4)*(1-phi**5)
 			sOUT%CFLUX%ENZANAMMOX_to_DOM=sOUT%CFLUX%ENZNm_to_DOM(4)*(phi**5)
 			

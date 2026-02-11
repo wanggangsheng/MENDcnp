@@ -1,4 +1,4 @@
-#define USE_MPI
+#define USE_MPI 
     PROGRAM MEND_main
     !MEND: Microbial-ENzyme Decomposition model
     !C  Author: GANGSHENG WANG @ ORNL

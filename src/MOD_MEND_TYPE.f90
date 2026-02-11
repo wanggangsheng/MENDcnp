@@ -1,4 +1,4 @@
-MODULE MOD_MEND_TYPE    
+MODULE MOD_MEND_TYPE     
     ! File:   STRUCT_MEND.F90
     ! Author: GANGSHENG WANG @ ORNL
     ! Updated: July 15, 2015
